@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Buoi_10_Comprehensive_Testing_Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="listeners.TestScreenshotListener" />
+    </listeners>
+
+    <test name="Shopee_Facebook_OrangeHRM_Tests">
+        <classes>
+            <class name="tests.ShopeeCartTest" />
+            <class name="tests.FacebookRegisterTest" />
+            <class name="tests.OrangeHrmE2ETest" />
+        </classes>
+    </test>
+
+</suite>

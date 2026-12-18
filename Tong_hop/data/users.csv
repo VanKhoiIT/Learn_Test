@@ -1,0 +1,3 @@
+name,email,password,day,month,year,firstName,lastName,company,address,country,state,city,zipcode,mobile
+Nguyen Van A,autotest_csv_01@example.com,Test@12345,15,May,2000,Nguyen,Van A,AutoTest Corp,123 Le Loi,United States,California,Los Angeles,90001,0901234567
+User CSV Sai Email,email_khong_hop_le,Test@12345,15,May,2000,Le,Van Sai,AutoTest Corp,123 Le Loi,United States,California,Los Angeles,90001,0901234567

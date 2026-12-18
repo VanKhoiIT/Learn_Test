@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Buoi_6_Advanced_Interactions_Suite" verbose="1">
+    <test name="Actions_Robot_Alert_Popup_IFrame_Tests">
+        <classes>
+            <class name="tests.Lab1_ActionsClassTest" />
+            <class name="tests.Lab2_RobotClassTest" />
+            <class name="tests.Lab3_AlertHandlingTest" />
+            <class name="tests.Lab4_PopupWindowTest" />
+            <class name="tests.Lab5_IFrameHandlingTest" />
+        </classes>
+    </test>
+</suite>

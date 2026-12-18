@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Tong_Hop_AutomationExercise_Suite" verbose="1">
+
+    <!-- TestListener da duoc gan qua @Listeners(TestListener.class) tren BaseTest
+         de chay duoc ca khi chay le tung file lan khi chay toan bo testng.xml -->
+
+    <test name="AutomationExercise_POM_DDT_Tests">
+        <classes>
+            <class name="tests.AuthTest" />
+            <class name="tests.ProductDetailTest" />
+            <class name="tests.SearchProductTest" />
+        </classes>
+    </test>
+
+</suite>

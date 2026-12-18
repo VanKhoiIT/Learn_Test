@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Buoi_5_Lab1_Priority_Suite" verbose="1">
+    <test name="Lab1_Priority_Test_Google">
+        <classes>
+            <class name="lab1.GooglePriorityTest" />
+        </classes>
+    </test>
+</suite>
+

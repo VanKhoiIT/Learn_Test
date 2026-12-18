@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Buoi_9_Data_Driven_Testing_Suite" verbose="1">
+    <test name="Excel_DDT_Webmail_Tests">
+        <classes>
+            <class name="tests.ComposeEmailDDTTest" />
+            <class name="tests.CreateContactsDDTTest" />
+            <class name="tests.ReceivingEmailDDTTest" />
+        </classes>
+    </test>
+</suite>

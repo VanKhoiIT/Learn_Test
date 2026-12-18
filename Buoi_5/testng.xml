@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Buoi_5_Multi_Suite" verbose="1">
+
+    <!-- Test 1: Priority Test Google Search -->
+    <test name="Lab1_Priority_Test_Google">
+        <classes>
+            <class name="lab1.GooglePriorityTest" />
+        </classes>
+    </test>
+
+    <!-- Test 2: Multi-suite Package 1 (com.suite1.Flipkart) -->
+    <test name="Lab2_Suite1_Flipkart">
+        <classes>
+            <class name="com.suite1.Flipkart" />
+        </classes>
+    </test>
+
+    <!-- Test 3: Multi-suite Package 2 (com.suite2.Snapdeal) -->
+    <test name="Lab2_Suite2_Snapdeal">
+        <classes>
+            <class name="com.suite2.Snapdeal" />
+        </classes>
+    </test>
+
+</suite>

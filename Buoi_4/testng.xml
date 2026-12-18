@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Buoi_4_Test_Suite" verbose="1">
+    <test name="Checkbox_Radio_Dropdown_Tests">
+        <classes>
+            <class name="tests.Lab1_FindElementRadio" />
+            <class name="tests.Lab2_FindElementsRadioList" />
+            <class name="tests.Lab3_RadioCheckboxDropdown" />
+            <class name="tests.Lab4_OrangeHRMTestNG" />
+        </classes>
+    </test>
+</suite>

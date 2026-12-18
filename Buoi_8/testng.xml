@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Buoi_8_OrangeHRM_POM_Maven_Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="listeners.CustomTestListener" />
+    </listeners>
+
+    <test name="OrangeHRM_Full_Features_Tests">
+        <classes>
+            <class name="tests.LoginFeaturesTest" />
+            <class name="tests.AdminUserManagementTest" />
+            <class name="tests.MyInfoUpdateTest" />
+            <class name="tests.PimEmployeeTest" />
+        </classes>
+    </test>
+
+</suite>

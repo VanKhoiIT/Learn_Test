@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Buoi_7_Page_Object_Model_Suite" verbose="1">
+    <test name="POM_Tests">
+        <classes>
+            <class name="tests.LoginTest" />
+            <class name="tests.DashboardNavigationTest" />
+            <class name="tests.DemoQATextBoxPOMTest" />
+            <class name="tests.PageFactoryTest" />
+        </classes>
+    </test>
+</suite>

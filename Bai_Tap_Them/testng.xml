@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Bai_Tap_Them_OrangeHRM_Suite" verbose="1">
+
+    <!-- TestListener da duoc gan qua @Listeners(TestListener.class) tren BaseTest -->
+
+    <test name="OrangeHRM_Login_And_PIM_Tests">
+        <classes>
+            <class name="tests.LoginTest" />
+            <class name="tests.PimEmployeeTest" />
+        </classes>
+    </test>
+
+</suite>
+
